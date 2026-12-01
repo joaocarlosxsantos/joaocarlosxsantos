@@ -1,55 +1,94 @@
-<h2 align="left">👋 Olá! Meu nome é João Carlos</h2>
-
-###
-
-<p align="left">Sou apaixonado por tecnologia e estou sempre buscando novas formas de aplicar inovação para resolver problemas reais. Tenho interesse especial em análise de dados e tecnologias emergentes, explorando constantemente novas ferramentas e técnicas para aprimorar minhas habilidades.<br><br>💻 Programo por hobby e, atualmente, tenho focado bastante em C# e .NET, além de Python e JavaScript, linguagens que utilizo para desenvolver diversos projetos pessoais e profissionais. Adoro planejar e estruturar projetos, transformando ideias em soluções práticas e eficientes.<br><br>💼 Atualmente, atuo como Desenvolvedor .NET na Evertec Brasil, contribuindo para a manutenção e evolução de sistemas críticos voltados à prevenção de fraudes em transações financeiras. Estou sempre aberto a novos desafios e oportunidades para crescer na área de TI.<br><br>Sinta-se à vontade para explorar meus repositórios e projetos, e não hesite em entrar em contato para discutir ideias ou possíveis colaborações!</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://portifolio-ashy-psi-11.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portf%C3%B3lio&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="codepen logo"  />
+<div align="center">
+  <a href="https://portifolio-joao-carlos.vercel.app/">
+    <img src="./assets/banner.svg" alt="João Carlos Xavier Santos — Desenvolvedor Backend" width="100%" />
   </a>
-  <a href="https://www.linkedin.com/in/jjoaocarlos/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+
+  <br /><br />
+
+  <a href="https://portifolio-joao-carlos.vercel.app/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-FF7A30?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" height="32" />
   </a>
-  <a href="mailto:joaocarlos.xsantos@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+  <a href="https://portifolio-joao-carlos.vercel.app/curriculo-joao-carlos-xavier-santos.pdf">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-10141D?style=for-the-badge&logo=readthedocs&logoColor=FF7A30" alt="Currículo" height="32" />
+  </a>
+  <a href="https://www.linkedin.com/in/jjoaocarlos/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="32" />
+  </a>
+  <a href="mailto:joaocarlos.xsantos@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="32" />
   </a>
 </div>
 
-###
+---
+
+### 👨‍💻 Sobre mim
+
+Desenvolvedor backend com foco em **.NET (C#)** e atuação consolidada em **sistemas financeiros de alto volume transacional**. Minha trajetória foi construída do suporte técnico à engenharia de software, sempre buscando unir arquitetura sólida, performance e confiabilidade em produção.
+
+- 🛡️ Experiência com **sistemas antifraude** em larga escala, microsserviços em **ASP.NET Core**, backoffice e otimização de acesso a dados em **Oracle** (Entity Framework e Dapper) na **Evertec Brasil**.
+- 💳 Vivência em **conciliação de pagamentos**, APIs RESTful, testes automatizados (**xUnit / NUnit**), mensageria assíncrona (**Kafka**, **RabbitMQ**, **Amazon SQS**) e migrações multi-cloud na **Conciliadora**.
+- ☁️ Prática em ambientes **AWS** e **Azure**, conteinerização com **Docker** e **Kubernetes**, e pipelines de CI/CD com **Jenkins**.
+- 💬 Aberto a novas oportunidades, colaborações e boas conversas sobre backend, arquitetura e sistemas financeiros.
+
+---
+
+### 🛠️ Stack Técnica
+
+| Área | Tecnologias & Ferramentas |
+| :--- | :--- |
+| **Linguagens & Frameworks** | `C#` · `.NET / ASP.NET Core` · `Entity Framework` · `Dapper` · `Python` · `JavaScript / Node.js` · `Java` |
+| **Cloud, Mensageria & DevOps** | `AWS (EC2, S3, Lambda)` · `Azure` · `Docker` · `Kubernetes` · `Jenkins` · `Kafka` · `RabbitMQ` · `Amazon SQS` |
+| **Bancos de Dados** | `Oracle` · `PostgreSQL` · `MongoDB` |
+| **Arquitetura & Qualidade** | `Microsserviços` · `APIs RESTful & SOAP` · `Clean Architecture` · `xUnit / NUnit` · `GitFlow` · `Scrum` |
+
+<div align="center">
+  <br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="32" alt="C#" title="C#" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="32" alt=".NET" title=".NET" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" height="32" alt="AWS" title="AWS" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="32" alt="Azure" title="Azure" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="32" alt="Kubernetes" title="Kubernetes" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="32" alt="Oracle" title="Oracle" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" title="PostgreSQL" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="32" alt="MongoDB" title="MongoDB" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" title="Python" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" title="Node.js" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32" alt="Java" title="Java" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="32" alt="Jenkins" title="Jenkins" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" title="Git" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" alt="Linux" title="Linux" />
+</div>
+
+---
+
+### 🚀 Projetos em Destaque
+
+| Projeto | Descrição | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Mutano Contas** | Aplicação de controle financeiro pessoal | TypeScript | [Código](https://github.com/joaocarlosxsantos/mutano_contas) · [Site](https://financeiro2-delta.vercel.app) |
+| **Rotina** | App de controle e acompanhamento de rotina | TypeScript | [Código](https://github.com/joaocarlosxsantos/rotina) · [Site](https://rotina-self.vercel.app) |
+| **Fita Corp.** | Loja multimarcas na Shopify criada do zero em equipe | Liquid | [Site](https://www.fitacorp.com.br/) |
+| **Mensageria Aniversário** | Sistema de envio automatizado de mensagens de aniversário | JavaScript | [Código](https://github.com/joaocarlosxsantos/mensageria_aniversario) |
+| **Envio Email** | Sistema de disparo de e-mails para múltiplos destinatários | JavaScript | [Código](https://github.com/joaocarlosxsantos/envio_email) · [Site](https://enviodeemail.vercel.app) |
+| **Análise Dados Futebol** | Análise e visualização de dados de futebol | JavaScript | [Código](https://github.com/joaocarlosxsantos/analise_dados_futebol) · [Site](https://analisededadosfutebol.vercel.app) |
+
+---
+
+<div align="center">
+  Veja mais detalhes sobre minha trajetória e projetos em <a href="https://portifolio-joao-carlos.vercel.app/"><strong>portifolio-joao-carlos.vercel.app</strong></a>
+</div>

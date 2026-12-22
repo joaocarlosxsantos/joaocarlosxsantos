@@ -102,7 +102,7 @@ Além do desenvolvimento backend, construo e mantenho fluxos de trabalho com LLM
 | **RadarDev** | Portal de busca e controle de vagas para desenvolvedores | TypeScript | [Código](https://github.com/joaocarlosxsantos/portal_vagas) · [Site](https://portal-vagas-sand.vercel.app) |
 | **Rotina** | App de controle e acompanhamento de rotina | TypeScript | [Código](https://github.com/joaocarlosxsantos/rotina) · [Site](https://rotina-self.vercel.app) |
 | **Fita Corp.** | Loja multimarcas na Shopify criada do zero em equipe | Liquid | [Site](https://www.fitacorp.com.br/) |
-| **Mensageria Aniversário** | Sistema de envio automatizado de mensagens de aniversário | JavaScript | [Código](https://github.com/joaocarlosxsantos/mensageria_aniversario) |
+| **Mensageria Aniversário** | Sistema de envio automatizado de mensagens de aniversário | TypeScript | [Código](https://github.com/joaocarlosxsantos/mensageria_aniversario) |
 | **Envio Email** | Sistema de disparo de e-mails para múltiplos destinatários | JavaScript | [Código](https://github.com/joaocarlosxsantos/envio_email) · [Site](https://enviodeemail.vercel.app) |
 | **Análise Dados Futebol** | Análise e visualização de dados de futebol | JavaScript | [Código](https://github.com/joaocarlosxsantos/analise_dados_futebol) · [Site](https://analisededadosfutebol.vercel.app) |
 

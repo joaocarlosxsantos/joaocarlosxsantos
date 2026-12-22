@@ -76,6 +76,24 @@ Desenvolvedor backend com foco em **.NET (C#)** e atuação consolidada em **sis
 
 ---
 
+### 🤖 Engenharia de IA no Dia a Dia
+
+Além do desenvolvimento backend, construo e mantenho fluxos de trabalho com LLMs e agentes para automação, engenharia de software e produtividade.
+
+| Conceito | Como aplico na prática |
+| :--- | :--- |
+| **Prompt & Context Engineering** | Catálogo de skills reutilizáveis, compressão e curadoria de contexto para reduzir ruído e custo de tokens. |
+| **RAG** | Memória compartilhada em Obsidian somada à busca de documentação e código via `context7`, `codegraph` e `openwiki`. |
+| **Tool Use & MCP** | Integração via Model Context Protocol com ferramentas de terminal, navegador, code review e CLIs próprias. |
+| **Multi-Agent Orchestration** | Equipe de agentes com papéis definidos (orquestrador, implementador, revisor, crítico e monitor) trabalhando em paralelo. |
+| **Guardrails & Human-in-the-Loop** | Isolamento de contexto entre projetos e aprovação humana obrigatória antes de ações críticas ou destrutivas. |
+| **Model Routing & Fallback** | Roteamento multi-provedor conforme cota, tarefa e custo, com fallback para execução local quando necessário. |
+| **Computer Use** | Automação de navegador via CLI e extensão própria para controle direto de abas do Chrome. |
+| **Local AI & Quantização** | Modelos locais com **Ollama** e **Qwen** quantizados em **GGUF** para tarefas offline e baixo custo. |
+| **Evals & Structured Outputs** | Respostas validadas por schema rígido e suítes de avaliação para comparar mudanças em prompts e pipelines. |
+
+---
+
 ### 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Stack | Links |

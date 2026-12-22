@@ -98,7 +98,8 @@ Além do desenvolvimento backend, construo e mantenho fluxos de trabalho com LLM
 
 | Projeto | Descrição | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Mutano Contas** | Aplicação de controle financeiro pessoal | TypeScript | [Código](https://github.com/joaocarlosxsantos/mutano_contas) · [Site](https://financeiro2-delta.vercel.app) |
+| **Mutano Contas** | Aplicação de controle financeiro pessoal | TypeScript | [Código](https://github.com/joaocarlosxsantos/mutano_contas) · [Site](https://mutanocontas.vercel.app/) |
+| **RadarDev** | Portal de busca e controle de vagas para desenvolvedores | TypeScript | [Código](https://github.com/joaocarlosxsantos/portal_vagas) · [Site](https://portal-vagas-sand.vercel.app) |
 | **Rotina** | App de controle e acompanhamento de rotina | TypeScript | [Código](https://github.com/joaocarlosxsantos/rotina) · [Site](https://rotina-self.vercel.app) |
 | **Fita Corp.** | Loja multimarcas na Shopify criada do zero em equipe | Liquid | [Site](https://www.fitacorp.com.br/) |
 | **Mensageria Aniversário** | Sistema de envio automatizado de mensagens de aniversário | JavaScript | [Código](https://github.com/joaocarlosxsantos/mensageria_aniversario) |

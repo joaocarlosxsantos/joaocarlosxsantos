@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="João Carlos Xavier Santos — Desenvolvedor Backend .NET, AWS, Azure e Microsserviços">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="João Carlos Xavier Santos — Desenvolvedor Backend .NET, AWS, Azure e Engenharia com IA">
   <defs>
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050608" />
-      <stop offset="100%" stop-color="#0B0E14" />
+      <stop offset="0%" stop-color="#161920" />
+      <stop offset="100%" stop-color="#1E222B" />
     </linearGradient>
     <radialGradient id="orange-glow" cx="88%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#FF7A30" stop-opacity="0.18" />
-      <stop offset="60%" stop-color="#FF7A30" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#FF7A30" stop-opacity="0" />
+      <stop offset="0%" stop-color="#E07A47" stop-opacity="0.13" />
+      <stop offset="60%" stop-color="#E07A47" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#E07A47" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF7A30" stop-opacity="1" />
-      <stop offset="70%" stop-color="#FF7A30" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#FF7A30" stop-opacity="0" />
+      <stop offset="0%" stop-color="#E07A47" stop-opacity="1" />
+      <stop offset="70%" stop-color="#E07A47" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#E07A47" stop-opacity="0" />
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E4E6EB" stroke-opacity="0.045" stroke-width="1" />
     </pattern>
     <clipPath id="card-clip">
       <rect x="1" y="1" width="898" height="218" rx="16" ry="16" />
@@ -31,45 +31,54 @@
     <rect x="0" y="0" width="900" height="3" fill="url(#accent-line)" />
 
     <!-- Subtle architecture nodes on the right -->
-    <g transform="translate(690, 44)" opacity="0.9">
-      <line x1="48" y1="26" x2="112" y2="54" stroke="#FF7A30" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 3" />
-      <line x1="112" y1="54" x2="48" y2="96" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5" />
-      <line x1="48" y1="96" x2="128" y2="116" stroke="#FF7A30" stroke-opacity="0.45" stroke-width="1.5" />
+    <g transform="translate(690, 26)" opacity="0.9">
+      <line x1="48" y1="23" x2="134" y2="49" stroke="#E07A47" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 3" />
+      <line x1="134" y1="49" x2="48" y2="87" stroke="#E4E6EB" stroke-opacity="0.2" stroke-width="1.5" />
+      <line x1="48" y1="87" x2="137" y2="113" stroke="#E07A47" stroke-opacity="0.45" stroke-width="1.5" />
+      <line x1="137" y1="113" x2="58" y2="151" stroke="#E4E6EB" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="4 3" />
 
-      <rect x="16" y="10" width="64" height="30" rx="8" fill="#10141D" stroke="#262C3A" stroke-width="1.2" />
-      <circle cx="28" cy="25" r="3.5" fill="#FF7A30" />
-      <text x="38" y="29" fill="#D4D4D1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">.NET</text>
+      <rect x="16" y="8" width="64" height="30" rx="8" fill="#1E222B" stroke="#313746" stroke-width="1.2" />
+      <circle cx="28" cy="23" r="3.5" fill="#E07A47" />
+      <text x="38" y="27" fill="#C4CAD6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">.NET</text>
 
-      <rect x="86" y="40" width="76" height="30" rx="8" fill="#10141D" stroke="#FF7A30" stroke-opacity="0.55" stroke-width="1.2" />
-      <circle cx="98" cy="55" r="3.5" fill="#FF7A30" />
-      <text x="108" y="59" fill="#F7F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Cloud</text>
+      <rect x="96" y="34" width="76" height="30" rx="8" fill="#1E222B" stroke="#E07A47" stroke-opacity="0.55" stroke-width="1.2" />
+      <circle cx="108" cy="49" r="3.5" fill="#E07A47" />
+      <text x="118" y="53" fill="#E4E6EB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Cloud</text>
 
-      <rect x="10" y="82" width="76" height="30" rx="8" fill="#10141D" stroke="#262C3A" stroke-width="1.2" />
-      <circle cx="22" cy="97" r="3.5" fill="#38BDF8" />
-      <text x="32" y="101" fill="#D4D4D1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Queue</text>
+      <rect x="10" y="72" width="76" height="30" rx="8" fill="#1E222B" stroke="#313746" stroke-width="1.2" />
+      <circle cx="22" cy="87" r="3.5" fill="#38BDF8" />
+      <text x="32" y="91" fill="#C4CAD6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Queue</text>
 
-      <rect x="96" y="102" width="70" height="30" rx="8" fill="#10141D" stroke="#262C3A" stroke-width="1.2" />
-      <circle cx="108" cy="117" r="3.5" fill="#22C55E" />
-      <text x="118" y="121" fill="#D4D4D1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Data</text>
+      <rect x="102" y="98" width="70" height="30" rx="8" fill="#1E222B" stroke="#313746" stroke-width="1.2" />
+      <circle cx="114" cy="113" r="3.5" fill="#22C55E" />
+      <text x="124" y="117" fill="#C4CAD6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Data</text>
+
+      <rect x="14" y="136" width="88" height="30" rx="8" fill="#1E222B" stroke="#313746" stroke-width="1.2" />
+      <circle cx="26" cy="151" r="3.5" fill="#EB8D5E" />
+      <text x="36" y="155" fill="#C4CAD6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">AI / MCP</text>
     </g>
 
     <!-- Status / Location pill -->
     <g transform="translate(44, 38)">
-      <rect x="0" y="0" width="232" height="26" rx="13" fill="#11141B" stroke="#232834" stroke-width="1" />
-      <circle cx="15" cy="13" r="4" fill="#FF7A30" />
-      <text x="27" y="17" fill="#D4D4D1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4">BACKEND ENGINEER · BH, BR</text>
+      <rect x="0" y="0" width="240" height="26" rx="13" fill="#1E222B" stroke="#313746" stroke-width="1" />
+      <g transform="translate(10, 4) scale(0.28)">
+        <path d="M22 21L11 32L22 43" fill="none" stroke="#E4E6EB" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M42 21L53 32L42 43" fill="none" stroke="#E4E6EB" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="36" y1="16" x2="28" y2="48" stroke="#E07A47" stroke-width="5.2" stroke-linecap="round" />
+      </g>
+      <text x="34" y="17" fill="#C4CAD6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4">BACKEND ENGINEER · BH, BR</text>
     </g>
 
     <!-- Name & Role -->
-    <text x="44" y="108" fill="#F7F7F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">João Carlos Xavier Santos</text>
-    <text x="44" y="140" fill="#A9A9A4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Desenvolvedor Backend  ·  .NET (C#)  ·  AWS &amp; Azure  ·  Microsserviços</text>
+    <text x="44" y="108" fill="#E4E6EB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">João Carlos Xavier Santos</text>
+    <text x="44" y="140" fill="#AEB6C4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Desenvolvedor Backend  ·  .NET (C#)  ·  AWS &amp; Azure  ·  Engenharia com IA</text>
 
     <!-- Bottom tagline -->
-    <line x1="44" y1="166" x2="620" y2="166" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" />
-    <text x="44" y="190" fill="#FF7A30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">&gt;</text>
-    <text x="58" y="190" fill="#D4D4D1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Sistemas financeiros de alto volume · Antifraude · APIs &amp; Mensageria</text>
+    <line x1="44" y1="166" x2="620" y2="166" stroke="#E4E6EB" stroke-opacity="0.08" stroke-width="1" />
+    <text x="44" y="190" fill="#E07A47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">&gt;</text>
+    <text x="58" y="190" fill="#C4CAD6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Sistemas financeiros de alto volume · Antifraude · APIs &amp; Mensageria</text>
   </g>
 
   <!-- Outer border -->
-  <rect x="1" y="1" width="898" height="218" rx="16" ry="16" fill="none" stroke="#222630" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="218" rx="16" ry="16" fill="none" stroke="#313746" stroke-width="1.5" />
 </svg>

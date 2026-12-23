@@ -6,10 +6,10 @@
   <br /><br />
 
   <a href="https://portifolio-joao-carlos.vercel.app/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-FF7A30?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" height="32" />
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-E07A47?style=for-the-badge&logo=vercel&logoColor=161920" alt="Portfólio" height="32" />
   </a>
   <a href="https://portifolio-joao-carlos.vercel.app/curriculo-joao-carlos-xavier-santos.pdf">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-10141D?style=for-the-badge&logo=readthedocs&logoColor=FF7A30" alt="Currículo" height="32" />
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-1E222B?style=for-the-badge&logo=readthedocs&logoColor=E07A47" alt="Currículo" height="32" />
   </a>
   <a href="https://www.linkedin.com/in/jjoaocarlos/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="32" />

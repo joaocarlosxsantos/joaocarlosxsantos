@@ -25,8 +25,8 @@
 
 Desenvolvedor backend com foco em **.NET (C#)** e atuação consolidada em **sistemas financeiros de alto volume transacional**. Minha trajetória foi construída do suporte técnico à engenharia de software, sempre buscando unir arquitetura sólida, performance e confiabilidade em produção.
 
-- 🛡️ Experiência com **sistemas antifraude** em larga escala, microsserviços em **ASP.NET Core**, backoffice e otimização de acesso a dados em **Oracle** (Entity Framework e Dapper) na **Evertec Brasil**.
-- 💳 Vivência em **conciliação de pagamentos**, APIs RESTful, testes automatizados (**xUnit / NUnit**), mensageria assíncrona (**Kafka**, **RabbitMQ**, **Amazon SQS**) e migrações multi-cloud na **Conciliadora**.
+- 🛡️ Experiência com **sistemas antifraude** em larga escala, microsserviços em **ASP.NET Core**, backoffice e otimização de acesso a dados em **Oracle** (Entity Framework e Dapper).
+- 💳 Vivência em **conciliação de pagamentos**, APIs RESTful, testes automatizados (**xUnit / NUnit**), mensageria assíncrona (**Kafka**, **RabbitMQ**, **Amazon SQS**) e migrações multi-cloud.
 - ☁️ Prática em ambientes **AWS** e **Azure**, conteinerização com **Docker** e **Kubernetes**, e pipelines de CI/CD com **Jenkins**.
 - 💬 Aberto a novas oportunidades, colaborações e boas conversas sobre backend, arquitetura e sistemas financeiros.
 
